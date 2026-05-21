@@ -1,0 +1,34 @@
+site_name: Desarrollo Web — HTML, CSS & JS
+site_description: Guía completa de desarrollo web moderno con HTML, CSS y JavaScript
+site_author: Tu Nombre
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+    - navigation.top
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: deep orange
+
+nav:
+  - Inicio: index.md
+  - Guía:
+    - Instalación: guia/instalacion.md
+    - Configuración: guia/configuracion.md
+    - Despliegue: guia/despliegue.md
+  - Ejemplos:
+    - Ejemplo práctico: ejemplos/ejemplo1.md
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
